@@ -1,5 +1,9 @@
 # student-deals-mcp
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![MCP](https://img.shields.io/badge/MCP-stdio-green.svg)
+
 MCP server exposing zero-cost, no-card-required deal intel as tools for any
 MCP client (Claude Code, Cursor, Doubao connector, ...). Intel only: no
 registration, no ordering, no card binding.
@@ -35,6 +39,15 @@ MCP client config:
 
 Data lives in `data/deals.json`, refreshed by periodic re-verification
 (status and deadlines subject to official pages).
+
+## Roadmap
+
+- [ ] Automatic data updates (#1)
+- [ ] HTTP transport mode (#2)
+
+## Contributing
+
+Issues and pull requests are welcome.
 
 ## License
 
