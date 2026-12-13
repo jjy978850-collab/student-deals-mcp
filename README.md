@@ -14,9 +14,18 @@ difference, card-required trials, or auto-charging trials.
 
 ## Tools
 
-- `list_deals`: list deals, optionally filtered by category (ai/dev/cloud/student)
-- `search_deals`: keyword search
+- `list_deals`: list deals, optionally filtered by category
+  (ai/dev/cloud/compute in the current snapshot; case-insensitive,
+  unknown categories return the valid list)
+- `search_deals`: keyword search; space-separated terms must all match,
+  title/provider hits rank first
 - `expiring_soon`: deals expiring within N days
+
+Deals past their deadline are excluded by default
+(`include_expired: true` to include them). Every response starts with the
+data snapshot date and warns when it is more than 7 days old.
+`limit` is clamped to 1-100 and `days` to 0-365; invalid values fall
+back to defaults instead of erroring.
 
 ## Usage
 
@@ -44,6 +53,12 @@ Data lives in `data/deals.json`, refreshed by periodic re-verification
 
 - [ ] Automatic data updates (#1)
 - [ ] HTTP transport mode (#2)
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests   # stdlib only, no extra deps
+```
 
 ## Contributing
 

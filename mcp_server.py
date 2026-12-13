@@ -4,9 +4,11 @@
 把全程 0 元、无需绑卡的福利情报暴露为 MCP 工具，供任何 MCP 客户端
 （Claude Code、Cursor、豆包连接器等）调用：
 - list_deals：列出福利，可按类别筛选
-- search_deals：按关键词搜索
+- search_deals：按关键词搜索（多词 AND，标题/提供方命中优先）
 - expiring_soon：即将到期的福利
 数据在 data/deals.json，由情报站定期复查更新；只提供情报，不注册、不下单、不绑卡。
+已过截止时间的福利默认不返回（include_expired=true 可包含），
+每次返回都带数据快照日期，过期太久会提醒复查。
 """
 import json
 import sys
@@ -14,73 +16,153 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "deals.json"
+VERSION = "1.1.0"
+# 数据快照超过这个天数未复查，返回结果里加提醒
+STALE_AFTER_DAYS = 7
+
+_INCLUDE_EXPIRED = {"type": "boolean",
+                    "description": "是否包含已过截止时间的福利，默认 false"}
+_LIMIT = {"type": "integer", "description": "最多返回条数，默认 20，范围 1-100"}
 
 TOOLS = [
     {"name": "list_deals",
-     "description": "列出全程 0 元、无需绑卡的福利情报，可按类别筛选（ai/dev/cloud/student 等）",
+     "description": "列出全程 0 元、无需绑卡的福利情报，可按类别筛选（ai/dev/cloud/compute 等，以数据中实际类别为准）",
      "inputSchema": {"type": "object", "properties": {
-         "category": {"type": "string", "description": "类别筛选，留空为全部"},
-         "limit": {"type": "integer", "description": "最多返回条数，默认 20"}}}},
+         "category": {"type": "string", "description": "类别筛选，留空为全部，不区分大小写"},
+         "limit": _LIMIT,
+         "include_expired": _INCLUDE_EXPIRED}}},
     {"name": "search_deals",
-     "description": "按关键词搜索福利情报（标题、提供方、摘要、标签）",
+     "description": "按关键词搜索福利情报（标题、提供方、摘要、标签）；多个词空格分隔表示全部命中",
      "inputSchema": {"type": "object", "properties": {
-         "keyword": {"type": "string", "description": "搜索关键词"},
-         "limit": {"type": "integer", "description": "最多返回条数，默认 20"}},
+         "keyword": {"type": "string", "description": "搜索关键词，多个词空格分隔"},
+         "limit": _LIMIT,
+         "include_expired": _INCLUDE_EXPIRED},
          "required": ["keyword"]}},
     {"name": "expiring_soon",
      "description": "列出未来 N 天内即将到期的福利，默认 7 天",
      "inputSchema": {"type": "object", "properties": {
-         "days": {"type": "integer", "description": "天数，默认 7"},
-         "limit": {"type": "integer", "description": "最多返回条数，默认 20"}}}},
+         "days": {"type": "integer", "description": "天数，默认 7，范围 0-365"},
+         "limit": _LIMIT}}},
 ]
 
 
 def load_deals():
     try:
-        return json.loads(DATA.read_text(encoding="utf-8"))
+        data = json.loads(DATA.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return []
+    return data if isinstance(data, list) else []
 
 
-def fmt(deals):
-    lines = []
+def parse_deadline(value):
+    """解析截止时间；支持 'YYYY-MM-DD HH:MM' 和 'YYYY-MM-DD'（按当天 23:59）。
+
+    解析不了返回 None（视为未公布，不当作已过期误杀）。
+    """
+    if not value or not isinstance(value, str):
+        return None
+    value = value.strip()
+    for fmt_str, width in (("%Y-%m-%d %H:%M", 16), ("%Y-%m-%d", 10)):
+        try:
+            when = datetime.strptime(value[:width], fmt_str)
+        except ValueError:
+            continue
+        if fmt_str == "%Y-%m-%d":
+            when = when.replace(hour=23, minute=59)
+        return when
+    return None
+
+
+def is_expired(deal, now=None):
+    when = parse_deadline(deal.get("deadline"))
+    return when is not None and when < (now or datetime.now())
+
+
+def _clamp_int(value, default, lo, hi):
+    """参数容错：非数字用默认值，超出范围截断，不抛错。"""
+    try:
+        n = int(value)
+    except (TypeError, ValueError):
+        return default
+    return max(lo, min(hi, n))
+
+
+def freshness_header(deals, now=None):
+    """数据新鲜度提示：快照日期取 lastVerified 最大值，太旧就提醒。"""
+    now = now or datetime.now()
+    verified = [d.get("lastVerified") for d in deals if d.get("lastVerified")]
+    if not verified:
+        return "（数据快照日期未知，领取前请到官方入口复核）"
+    latest = max(verified)
+    try:
+        age = (now.date() - datetime.strptime(latest[:10], "%Y-%m-%d").date()).days
+    except ValueError:
+        return "（数据快照日期未知，领取前请到官方入口复核）"
+    if age > STALE_AFTER_DAYS:
+        return ("（数据快照：%s，已 %d 天未复查，额度与截止时间可能已变化，"
+                "领取前务必到官方入口确认）" % (latest, age))
+    return "（数据快照：%s，领取前请以官方入口为准）" % latest
+
+
+def fmt(deals, all_deals=None, now=None):
+    lines = [freshness_header(all_deals if all_deals is not None else deals, now)]
     for d in deals:
         lines.append(
             "- 【%s】%s\n  %s\n  额度：%s｜费用：%s｜截止：%s\n  官方入口：%s" % (
                 d.get("provider", ""), d.get("title", ""), d.get("summary", ""),
                 d.get("quota", ""), d.get("cost", ""),
                 d.get("deadline") or "未公布", d.get("officialUrl", "")))
-    return "\n".join(lines) or "没有符合条件的福利。"
+    if len(lines) == 1:
+        lines.append("没有符合条件的福利。")
+    return "\n".join(lines)
 
 
-def call_tool(name, args):
+def _visible(deals, args, now):
+    if args.get("include_expired"):
+        return deals
+    return [d for d in deals if not is_expired(d, now)]
+
+
+def call_tool(name, args, now=None):
+    args = args or {}
+    now = now or datetime.now()
     deals = load_deals()
-    limit = int(args.get("limit") or 20)
+    limit = _clamp_int(args.get("limit"), 20, 1, 100)
     if name == "list_deals":
-        cat = (args.get("category") or "").strip()
+        cat = str(args.get("category") or "").strip().lower()
+        pool = _visible(deals, args, now)
         if cat:
-            deals = [d for d in deals if d.get("category") == cat]
-        return fmt(deals[:limit])
+            hits = [d for d in pool if str(d.get("category") or "").lower() == cat]
+            if not hits:
+                cats = sorted({str(d.get("category")) for d in deals if d.get("category")})
+                return ("没有类别为「%s」的福利。现有类别：%s。\n%s"
+                        % (cat, "、".join(cats) or "无", freshness_header(deals, now)))
+            pool = hits
+        return fmt(pool[:limit], deals, now)
     if name == "search_deals":
-        kw = (args.get("keyword") or "").lower()
-        hits = [d for d in deals if kw in json.dumps(d, ensure_ascii=False).lower()]
-        return fmt(hits[:limit])
+        terms = str(args.get("keyword") or "").lower().split()
+        if not terms:
+            return "请提供搜索关键词，例如 search_deals(keyword=\"免费额度\")。"
+        scored = []
+        for d in _visible(deals, args, now):
+            haystack = json.dumps(d, ensure_ascii=False).lower()
+            if not all(t in haystack for t in terms):
+                continue
+            # 标题/提供方命中权重更高，排前面
+            head = (str(d.get("title") or "") + " " + str(d.get("provider") or "")).lower()
+            score = sum(2 if t in head else 1 for t in terms)
+            scored.append((score, d))
+        scored.sort(key=lambda x: -x[0])
+        return fmt([d for _, d in scored[:limit]], deals, now)
     if name == "expiring_soon":
-        days = int(args.get("days") or 7)
-        now = datetime.now()
+        days = _clamp_int(args.get("days"), 7, 0, 365)
         soon = []
         for d in deals:
-            dl = d.get("deadline")
-            if not dl:
-                continue
-            try:
-                when = datetime.strptime(dl[:16], "%Y-%m-%d %H:%M")
-            except ValueError:
-                continue
-            if now <= when <= now + timedelta(days=days):
+            when = parse_deadline(d.get("deadline"))
+            if when is not None and now <= when <= now + timedelta(days=days):
                 soon.append((when, d))
         soon.sort(key=lambda x: x[0])
-        return fmt([d for _, d in soon[:limit]])
+        return fmt([d for _, d in soon[:limit]], deals, now)
     raise ValueError("未知工具：" + str(name))
 
 
@@ -91,7 +173,9 @@ def handle(req):
         return {"jsonrpc": "2.0", "id": rid, "result": {
             "protocolVersion": "2024-11-05",
             "capabilities": {"tools": {}},
-            "serverInfo": {"name": "student-deals", "version": "1.0.0"}}}
+            "serverInfo": {"name": "student-deals", "version": VERSION}}}
+    if method == "ping":
+        return {"jsonrpc": "2.0", "id": rid, "result": {}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": rid, "result": {"tools": TOOLS}}
     if method == "tools/call":
