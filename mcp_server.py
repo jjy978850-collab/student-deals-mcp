@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "deals.json"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 # 数据快照超过这个天数未复查，返回结果里加提醒
 STALE_AFTER_DAYS = 7
 
@@ -193,6 +193,57 @@ def handle(req):
             "error": {"code": -32601, "message": "未知方法：" + str(method)}}
 
 
+LANDING_HTML = r"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>student-deals-mcp · 学生免费福利情报</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b1220;color:#e8eef7}
+.wrap{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;margin:0 0 8px}h1 span{color:#5eead4}
+.sub{color:#9fb0c3;line-height:1.7;margin:0 0 28px}
+.card{background:#111a2e;border:1px solid #1e2c47;border-radius:16px;padding:20px;margin:16px 0}
+code{background:#0b1220;border:1px solid #1e2c47;border-radius:8px;padding:2px 8px;color:#5eead4;word-break:break-all}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1;min-width:200px;padding:12px 14px;border-radius:12px;border:1px solid #1e2c47;background:#0b1220;color:#e8eef7;font-size:16px}
+button{padding:12px 20px;border:0;border-radius:12px;background:#14b8a6;color:#04211d;font-weight:700;font-size:16px;cursor:pointer}
+.deal{border-top:1px solid #1e2c47;padding:14px 0}.deal:first-child{border-top:0}
+.deal b{font-size:17px}.meta{color:#9fb0c3;font-size:14px;line-height:1.7;margin-top:4px}
+a{color:#5eead4}.tag{display:inline-block;background:#12312c;color:#5eead4;border-radius:999px;padding:1px 10px;font-size:12px;margin-right:6px}
+footer{color:#64748b;font-size:13px;margin-top:36px;line-height:1.8}
+</style></head><body><div class="wrap">
+<h1>student-deals<span>-mcp</span></h1>
+<p class="sub">全程 0 元、无需绑卡的学生免费福利情报：AI 免费额度、云服务与学生权益、开发工具、免费算力。每天更新，过期自动过滤。</p>
+<div class="card"><b>给智能体用</b>
+<p class="meta">MCP 接口（Streamable HTTP）：<code id="mcp"></code><br>
+工具：<code>list_deals</code> <code>search_deals</code> <code>expiring_soon</code>，填进豆包连接器、Claude Code 等支持远程 MCP 的客户端即可。</p></div>
+<div class="card"><b>直接搜</b>
+<div class="row" style="margin-top:12px"><input id="q" placeholder="比如：GPU、学生、API、云服务器" onkeydown="if(event.key==='Enter')go()">
+<button onclick="go()">搜索</button><button onclick="soon()">即将到期</button></div>
+<div id="out" style="margin-top:8px"></div></div>
+<footer>数据为公开情报整理，领取前请以官方页面为准。开源：<a href="https://github.com/jjy978850-collab/student-deals-mcp">GitHub</a></footer>
+</div><script>
+document.getElementById('mcp').textContent=location.origin+'/mcp';
+async function call(name,args){
+ const r=await fetch('/mcp',{method:'POST',headers:{'Content-Type':'application/json'},
+ body:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/call',params:{name,arguments:args}})});
+ const j=await r.json();return j.result.content.map(c=>c.text).join('\n');}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(t){
+ const blocks=t.split(/\n(?=【|\d+\.)/).filter(x=>x.trim());
+ document.getElementById('out').innerHTML=blocks.length?blocks.map(b=>{
+  const lines=b.trim().split('\n');const head=esc(lines[0]);
+  const rest=lines.slice(1).map(l=>esc(l).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')).join('<br>');
+  return '<div class="deal"><b>'+head+'</b><div class="meta">'+rest+'</div></div>'}).join('')
+ :'<div class="meta">'+esc(t)+'</div>';}
+async function go(){const q=document.getElementById('q').value.trim();
+ document.getElementById('out').innerHTML='<div class="meta">搜索中…</div>';
+ render(await call('search_deals',{keyword:q||'免费',limit:20}));}
+async function soon(){document.getElementById('out').innerHTML='<div class="meta">查询中…</div>';
+ render(await call('expiring_soon',{days:14}));}
+go();
+</script></body></html>"""
+
 def serve_http(port):
     """HTTP 传输：POST /mcp 收 JSON-RPC（与 stdio 同协议），GET / 健康检查。
 
@@ -210,7 +261,9 @@ def serve_http(port):
             self.wfile.write(data)
 
         def do_GET(self):
-            if self.path in ("/", "/health"):
+            if self.path == "/":
+                self._send(200, LANDING_HTML, "text/html; charset=utf-8")
+            elif self.path == "/health":
                 self._send(200, json.dumps(
                     {"ok": True, "name": "student-deals", "version": VERSION,
                      "tools": [t["name"] for t in TOOLS]}, ensure_ascii=False))
