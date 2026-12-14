@@ -30,7 +30,9 @@ back to defaults instead of erroring.
 ## Usage
 
 ```bash
-python3 mcp_server.py   # stdio mode, launched by the MCP client
+python3 mcp_server.py            # stdio mode, launched by the MCP client
+python3 mcp_server.py --http 8000  # HTTP mode: POST /mcp (JSON-RPC), GET /health
+# PORT env var also switches to HTTP mode; Dockerfile included for cloud deploys
 ```
 
 MCP client config:

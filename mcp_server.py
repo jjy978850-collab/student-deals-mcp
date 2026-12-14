@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "deals.json"
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 # 数据快照超过这个天数未复查，返回结果里加提醒
 STALE_AFTER_DAYS = 7
 
@@ -193,7 +193,64 @@ def handle(req):
             "error": {"code": -32601, "message": "未知方法：" + str(method)}}
 
 
+def serve_http(port):
+    """HTTP 传输：POST /mcp 收 JSON-RPC（与 stdio 同协议），GET / 健康检查。
+
+    零依赖（http.server），供云端部署后被远程 MCP 客户端连接。
+    """
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+    class Handler(BaseHTTPRequestHandler):
+        def _send(self, code, body, ctype="application/json; charset=utf-8"):
+            data = body.encode("utf-8") if isinstance(body, str) else body
+            self.send_response(code)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+
+        def do_GET(self):
+            if self.path in ("/", "/health"):
+                self._send(200, json.dumps(
+                    {"ok": True, "name": "student-deals", "version": VERSION,
+                     "tools": [t["name"] for t in TOOLS]}, ensure_ascii=False))
+            else:
+                self._send(404, json.dumps({"error": "not found"}))
+
+        def do_POST(self):
+            if self.path.rstrip("/") not in ("/mcp", ""):
+                self._send(404, json.dumps({"error": "not found"}))
+                return
+            try:
+                length = int(self.headers.get("Content-Length") or 0)
+                req = json.loads(self.rfile.read(length) or b"{}")
+            except (ValueError, json.JSONDecodeError):
+                self._send(400, json.dumps(
+                    {"jsonrpc": "2.0", "id": None,
+                     "error": {"code": -32700, "message": "parse error"}}))
+                return
+            resp = handle(req)
+            if resp is None:
+                self._send(202, "")
+            else:
+                self._send(200, json.dumps(resp, ensure_ascii=False))
+
+        def log_message(self, *args):
+            pass
+
+    ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
+
+
 def main():
+    import os
+    if "--http" in sys.argv:
+        idx = sys.argv.index("--http")
+        port = int(sys.argv[idx + 1]) if idx + 1 < len(sys.argv) else int(os.environ.get("PORT", "8000"))
+        serve_http(port)
+        return
+    if os.environ.get("PORT"):
+        serve_http(int(os.environ["PORT"]))
+        return
     for line in sys.stdin:
         line = line.strip()
         if not line:
