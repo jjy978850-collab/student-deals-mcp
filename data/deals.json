@@ -869,7 +869,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-10-27"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Pinecone Starter 免费档（向量数据库，2 GB 存储 / 每月 100 万读单元 / 200 万写单元 / 500 万嵌入 Token）",
@@ -1073,8 +1073,8 @@
     "title": "华为云码道 CodeArts 代码智能体体验版（每月 500 万 Tokens）",
     "provider": "华为云码道 CodeArts 代码智能体体验版",
     "category": "dev",
-    "summary": "华为云码道 CodeArts 代码智能体体验版标价 $0.00，会话模型用量每月 500 万 Tokens，另含 500MB 知识空间和 5000 个代码库索引文件，可用于 AI …",
-    "quota": "华为云码道 CodeArts 代码智能体体验版标价 $0.00，会话模型用量每月 500 万 Tokens，另含 500MB 知识空间和 5000 个代码库索引文件，可用于 AI …",
+    "summary": "华为云码道 CodeArts 代码智能体体验版标价 ¥0，会话模型用量每月 500 万 Tokens，另含 500MB 知识空间和 5000 个代码库索引文件，可用于 AI …",
+    "quota": "华为云码道 CodeArts 代码智能体体验版标价 ¥0，会话模型用量每月 500 万 Tokens，另含 500MB 知识空间和 5000 个代码库索引文件，可用于 AI …",
     "cost": "全程 0 元",
     "deadline": null,
     "officialUrl": null,
@@ -1085,7 +1085,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-10-22"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "京东云 JoyCode 团队版限时免费（每席位 10,000 积分）",
@@ -1103,7 +1103,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-10-04"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "ChatAnywhere GPT_API_free（GitHub 免费中转）",
@@ -1121,7 +1121,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-09-18"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "CodeGeeX",
@@ -1140,24 +1140,6 @@
       "未核实"
     ],
     "lastVerified": "2026-08-29"
-  },
-  {
-    "title": "MonkeyCode（免费云端 AI 编程平台）",
-    "provider": "MonkeyCode",
-    "category": "dev",
-    "summary": "手机注册即用的免费云端 AI 编程平台，基础档模型（deepseek-v4-flash / kimi-k2.5 / minimax-m2.5 / qwen3.5-plus）每日赠送…",
-    "quota": "手机注册即用的免费云端 AI 编程平台，基础档模型（deepseek-v4-flash / kimi-k2.5 / minimax-m2.5 / qwen3.5-plus）每日赠送…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/monkeycode-free-daily/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-08-30"
   },
   {
     "title": "HeyDeer AI 代码审查 Free 档（每月 300 credits，首月 1,000，含私有仓库）",
@@ -1394,7 +1376,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-29"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Kiro",
@@ -1413,7 +1395,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-25"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "OpenAI Codex",
@@ -1432,7 +1414,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-25"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Bolt.new",
@@ -1451,7 +1433,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-21"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "FastGPT",
@@ -1470,7 +1452,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-21"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Cloudflare Workers AI",
@@ -1489,7 +1471,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-09-16"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "文心一言（百度）",
@@ -1508,26 +1490,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-17"
-  },
-  {
-    "title": "Mistral AI",
-    "provider": "Mistral AI",
-    "category": "ai",
-    "summary": "API 免费档（Experiment 计划）真实存在且覆盖全系模型（含 Mistral Large、Codestral），无需绑卡，但要过两道门：手机号验证 + 同意输入数据用于模型训练。官方已不再公开发布具体限额数字，以控制台 Admin Console → Limits 的实…",
-    "quota": "API 免费档（Experiment 计划）真实存在且覆盖全系模型（含 Mistral Large、Codestral），无需绑卡，但要过两道门：手机号验证 + 同意输入数据用于模型训练。官方已不再公开发布具体限额数字，以控制台 Admin Console → Limits 的实时显示为准；常被引用的典型档位约 1 次/秒、500,000 tokens/分钟、10 亿 tokens/月。",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://baipiaoji.com/tools/mistral",
-    "conditions": "超过速率的请求被拒绝，等窗口重置即可继续，不产生费用。真正的墙是那道数据条款：不同意「数据用于训练」就开不了免费档——这是它与 Groq 等免费 API 最大的区别；升级付费档按官方条款不再以数据换额度。限额按工作区计。",
-    "risk": "官方依据：Mistral 官方文档 docs.mistral.ai/deployment/ai-studio/tier 与官方帮助中心 help.mistral.ai（限额以控制台实时数字为准）；域名被出口代理封锁未直抓，经搜索索引引文核实，典型数字…；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国外平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-08-17"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "DuckDuckGo AI Chat",
@@ -1546,7 +1509,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-17"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Ante",
@@ -1565,7 +1528,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-17"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "通义千问",
@@ -1584,7 +1547,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Google Gemini",
@@ -1603,7 +1566,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "ZCode 新用户 5 天体验，每天 800 万 Token",
@@ -1850,7 +1813,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-13"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Kimi（月之暗面）",
@@ -1869,7 +1832,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-12"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Claude",
@@ -1888,7 +1851,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-12"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Grok（xAI）",
@@ -1907,7 +1870,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-08"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Cohere",
@@ -1926,7 +1889,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-08-05"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "TRAE 国内版新用户限时免费用 MiniMax M4",
@@ -2218,7 +2181,7 @@
       "未核实",
       "谨慎"
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Cloudflare Pages 免费档",
@@ -2236,6 +2199,6 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-14"
   }
 ]

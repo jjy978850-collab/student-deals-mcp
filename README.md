@@ -16,9 +16,10 @@ difference, card-required trials, or auto-charging trials.
 
 - `list_deals`: list deals, optionally filtered by category
   (ai/dev/cloud/compute in the current snapshot; case-insensitive,
-  unknown categories return the valid list)
+  unknown categories return the valid list); supports `offset`
+  pagination, response footer carries `total` and `has_more`
 - `search_deals`: keyword search; space-separated terms must all match,
-  title/provider hits rank first
+  title/provider hits rank first; also supports `offset` pagination
 - `expiring_soon`: deals expiring within N days
 
 Deals past their deadline are excluded by default
@@ -51,10 +52,28 @@ MCP client config:
 Data lives in `data/deals.json`, refreshed by periodic re-verification
 (status and deadlines subject to official pages).
 
+HTTP mode notes: per-IP rate limit of 60 requests/minute (HTTP 429 when
+exceeded; client IP taken from the first `X-Forwarded-For` entry when
+behind a proxy). `GET /health` includes in-memory `stats` (start time,
+total requests, per-tool call counts; reset on restart).
+
+## Deployment (Altare)
+
+The public instance runs on Altare free hosting, deployed from this
+public GitHub repository. **Altare does not auto-deploy new commits**
+("Pushes are ignored; deploy by hand"): after pushing an update, open
+the Altare console app page → Deployments and click
+"部署最新版本" (deploy latest version), then verify `GET /health`
+shows the new version. A daily sync job refreshes `data/deals.json`
+and pushes it; once console login automation is available (saved
+password after reset), the sync job can click deploy itself — until
+then the deploy click is manual.
+
 ## Roadmap
 
-- [ ] Automatic data updates (#1)
-- [ ] HTTP transport mode (#2)
+- [x] Automatic data updates (#1, daily sync; deploy click still manual on Altare)
+- [x] HTTP transport mode (#2)
+- [x] Pagination, per-IP rate limiting, usage stats (v1.4.0)
 
 ## Tests
 

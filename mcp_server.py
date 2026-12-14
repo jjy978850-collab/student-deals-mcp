@@ -12,30 +12,33 @@
 """
 import json
 import sys
+import threading
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "deals.json"
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 # 数据快照超过这个天数未复查，返回结果里加提醒
 STALE_AFTER_DAYS = 7
 
 _INCLUDE_EXPIRED = {"type": "boolean",
                     "description": "是否包含已过截止时间的福利，默认 false"}
 _LIMIT = {"type": "integer", "description": "最多返回条数，默认 20，范围 1-100"}
+_OFFSET = {"type": "integer", "description": "分页偏移，默认 0；配合 limit 翻页，响应尾行含 total 与 has_more"}
 
 TOOLS = [
     {"name": "list_deals",
      "description": "列出全程 0 元、无需绑卡的福利情报，可按类别筛选（ai/dev/cloud/compute 等，以数据中实际类别为准）",
      "inputSchema": {"type": "object", "properties": {
          "category": {"type": "string", "description": "类别筛选，留空为全部，不区分大小写"},
-         "limit": _LIMIT,
+         "limit": _LIMIT, "offset": _OFFSET,
          "include_expired": _INCLUDE_EXPIRED}}},
     {"name": "search_deals",
      "description": "按关键词搜索福利情报（标题、提供方、摘要、标签）；多个词空格分隔表示全部命中",
      "inputSchema": {"type": "object", "properties": {
          "keyword": {"type": "string", "description": "搜索关键词，多个词空格分隔"},
-         "limit": _LIMIT,
+         "limit": _LIMIT, "offset": _OFFSET,
          "include_expired": _INCLUDE_EXPIRED},
          "required": ["keyword"]}},
     {"name": "expiring_soon",
@@ -104,7 +107,7 @@ def freshness_header(deals, now=None):
     return "（数据快照：%s，领取前请以官方入口为准）" % latest
 
 
-def fmt(deals, all_deals=None, now=None):
+def fmt(deals, all_deals=None, now=None, total=None, offset=0):
     lines = [freshness_header(all_deals if all_deals is not None else deals, now)]
     for d in deals:
         lines.append(
@@ -114,6 +117,10 @@ def fmt(deals, all_deals=None, now=None):
                 d.get("deadline") or "未公布", d.get("officialUrl", "")))
     if len(lines) == 1:
         lines.append("没有符合条件的福利。")
+    if total is not None:
+        lines.append("（分页：total=%d，offset=%d，returned=%d，has_more=%s）"
+                     % (total, offset, len(deals),
+                        "true" if offset + len(deals) < total else "false"))
     return "\n".join(lines)
 
 
@@ -128,6 +135,7 @@ def call_tool(name, args, now=None):
     now = now or datetime.now()
     deals = load_deals()
     limit = _clamp_int(args.get("limit"), 20, 1, 100)
+    offset = _clamp_int(args.get("offset"), 0, 0, 100000)
     if name == "list_deals":
         cat = str(args.get("category") or "").strip().lower()
         pool = _visible(deals, args, now)
@@ -138,7 +146,7 @@ def call_tool(name, args, now=None):
                 return ("没有类别为「%s」的福利。现有类别：%s。\n%s"
                         % (cat, "、".join(cats) or "无", freshness_header(deals, now)))
             pool = hits
-        return fmt(pool[:limit], deals, now)
+        return fmt(pool[offset:offset + limit], deals, now, total=len(pool), offset=offset)
     if name == "search_deals":
         terms = str(args.get("keyword") or "").lower().split()
         if not terms:
@@ -153,7 +161,8 @@ def call_tool(name, args, now=None):
             score = sum(2 if t in head else 1 for t in terms)
             scored.append((score, d))
         scored.sort(key=lambda x: -x[0])
-        return fmt([d for _, d in scored[:limit]], deals, now)
+        page = [d for _, d in scored[offset:offset + limit]]
+        return fmt(page, deals, now, total=len(scored), offset=offset)
     if name == "expiring_soon":
         days = _clamp_int(args.get("days"), 7, 0, 365)
         soon = []
@@ -164,6 +173,55 @@ def call_tool(name, args, now=None):
         soon.sort(key=lambda x: x[0])
         return fmt([d for _, d in soon[:limit]], deals, now)
     raise ValueError("未知工具：" + str(name))
+
+
+# ---- 访问统计（内存，重启清零）----
+_STATS_LOCK = threading.Lock()
+_STATS = {"started_at": datetime.now().isoformat(timespec="seconds"),
+          "total_requests": 0, "tool_calls": {}}
+
+
+def _record_request(tool_name=None):
+    with _STATS_LOCK:
+        _STATS["total_requests"] += 1
+        if tool_name:
+            _STATS["tool_calls"][tool_name] = _STATS["tool_calls"].get(tool_name, 0) + 1
+
+
+def stats_snapshot():
+    with _STATS_LOCK:
+        return {"started_at": _STATS["started_at"],
+                "total_requests": _STATS["total_requests"],
+                "tool_calls": dict(_STATS["tool_calls"])}
+
+
+# ---- IP 限流：每 IP 每分钟 60 次（滑动窗口，内存）----
+RATE_LIMIT_PER_MINUTE = 60
+_RATE_LOCK = threading.Lock()
+_RATE_HITS = {}
+
+
+def rate_limit_ok(ip, now_ts=None):
+    """True=放行并记录；False=超限。now_ts 可注入便于测试。"""
+    now_ts = time.time() if now_ts is None else now_ts
+    with _RATE_LOCK:
+        hits = [t for t in _RATE_HITS.get(ip, []) if now_ts - t < 60]
+        if len(hits) >= RATE_LIMIT_PER_MINUTE:
+            _RATE_HITS[ip] = hits
+            return False
+        hits.append(now_ts)
+        _RATE_HITS[ip] = hits
+        return True
+
+
+def client_ip(headers, remote_addr):
+    """Altare 在代理后：优先 X-Forwarded-For 第一个 IP，否则直连 IP。"""
+    xff = headers.get("X-Forwarded-For") if headers else None
+    if xff:
+        first = xff.split(",")[0].strip()
+        if first:
+            return first
+    return remote_addr or "unknown"
 
 
 def handle(req):
@@ -180,6 +238,7 @@ def handle(req):
         return {"jsonrpc": "2.0", "id": rid, "result": {"tools": TOOLS}}
     if method == "tools/call":
         params = req.get("params") or {}
+        _record_request(params.get("name"))
         try:
             text = call_tool(params.get("name"), params.get("arguments") or {})
             return {"jsonrpc": "2.0", "id": rid, "result": {
@@ -260,17 +319,31 @@ def serve_http(port):
             self.end_headers()
             self.wfile.write(data)
 
+        def _rate_limited(self):
+            if rate_limit_ok(client_ip(self.headers, self.client_address[0])):
+                return False
+            self._send(429, json.dumps(
+                {"error": "rate limit exceeded: max %d requests per minute per IP"
+                          % RATE_LIMIT_PER_MINUTE}, ensure_ascii=False))
+            return True
+
         def do_GET(self):
+            _record_request()
+            if self.path != "/health" and self._rate_limited():
+                return
             if self.path == "/":
                 self._send(200, LANDING_HTML, "text/html; charset=utf-8")
             elif self.path == "/health":
                 self._send(200, json.dumps(
                     {"ok": True, "name": "student-deals", "version": VERSION,
-                     "tools": [t["name"] for t in TOOLS]}, ensure_ascii=False))
+                     "tools": [t["name"] for t in TOOLS],
+                     "stats": stats_snapshot()}, ensure_ascii=False))
             else:
                 self._send(404, json.dumps({"error": "not found"}))
 
         def do_POST(self):
+            if self._rate_limited():
+                return
             if self.path.rstrip("/") not in ("/mcp", ""):
                 self._send(404, json.dumps({"error": "not found"}))
                 return
