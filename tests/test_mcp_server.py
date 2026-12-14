@@ -6,6 +6,7 @@ import os
 import sys
 import unittest
 from datetime import datetime
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -42,12 +43,29 @@ class ParamTest(unittest.TestCase):
 class ToolTest(unittest.TestCase):
     """Uses the real bundled data/deals.json (read-only)."""
 
+    # Expired-filter tests use fixture data, not the bundled deals.json:
+    # daily data syncs remove expired deals, so asserting on a specific
+    # expired entry in the real snapshot breaks on every sync.
+    FIXTURE = [
+        {"title": "Expired deal", "provider": "Fixture", "category": "ai",
+         "summary": "s", "quota": "q", "cost": "全程 0 元",
+         "deadline": "2026-12-13 00:00", "officialUrl": "https://example.com",
+         "lastVerified": "2026-12-13"},
+        {"title": "Active deal", "provider": "Fixture", "category": "ai",
+         "summary": "s", "quota": "q", "cost": "全程 0 元",
+         "deadline": "2026-12-31 23:59", "officialUrl": "https://example.com",
+         "lastVerified": "2026-12-13"},
+    ]
+
     def test_list_excludes_expired_by_default(self):
-        text = m.call_tool("list_deals", {"limit": 100}, now=NOW)
+        with mock.patch.object(m, "load_deals", return_value=self.FIXTURE):
+            text = m.call_tool("list_deals", {"limit": 100}, now=NOW)
         self.assertNotIn("2026-12-13 00:00", text)
+        self.assertIn("Active deal", text)
 
     def test_include_expired(self):
-        text = m.call_tool("list_deals", {"limit": 100, "include_expired": True}, now=NOW)
+        with mock.patch.object(m, "load_deals", return_value=self.FIXTURE):
+            text = m.call_tool("list_deals", {"limit": 100, "include_expired": True}, now=NOW)
         self.assertIn("2026-12-13 00:00", text)
 
     def test_unknown_category_lists_valid_ones(self):

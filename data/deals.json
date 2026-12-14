@@ -1,43 +1,5 @@
 [
   {
-    "title": "Qoder 国际版 MiniMax M4 每日限免",
-    "provider": "阿里云 Qoder",
-    "category": "ai",
-    "summary": "Qoder 国际版各适用产品内选择 MiniMax M4，同一账号多端共享",
-    "quota": "免费（每日额度内不扣积分，具体次数以产品内为准）",
-    "cost": "全程 0 元",
-    "deadline": "2026-12-13 00:00",
-    "officialUrl": "https://docs.qoder.com/zh/events/minimax-m4-discount",
-    "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "限产品内使用、自动发放、新用户可用、超额扣积分；新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。",
-    "risk": "额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国外平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-12-11"
-  },
-  {
-    "title": "Qoder 国内版 MiniMax M4 每日限免",
-    "provider": "阿里云 Qoder",
-    "category": "ai",
-    "summary": "Qoder 国内版各适用产品内选择 MiniMax M4，同一账号多端共享",
-    "quota": "免费（每日额度内不扣积分，具体次数以产品内为准）",
-    "cost": "全程 0 元",
-    "deadline": "2026-12-13 00:00",
-    "officialUrl": "https://docs.qoder.cn/events/minimax-m4-discount",
-    "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "限产品内使用、自动发放、新用户可用、超额扣积分；新注册用户和个人版付费老用户（含会员卡）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。",
-    "risk": "额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国内平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-12-11"
-  },
-  {
     "title": "扣子免费版限时每天登录领 120 积分",
     "provider": "字节 扣子",
     "category": "dev",
@@ -54,7 +16,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "TRAE 国内版限时免费用 Kuka-T",
@@ -73,7 +35,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "华为云码道新用户送 300 积分",
@@ -92,7 +54,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "华为云码道免费版每日签到领 50 积分",
@@ -111,26 +73,26 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "微信小程序送 10 亿 Token 与 10 万张生图",
     "provider": "腾讯云开发",
-    "category": "dev",
-    "summary": "生文：hy4-flash、hy4、hy3（12 月 30 日零点下线）、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy 3、DeepSeek V4.1 Flash 1017",
+    "category": "ai",
+    "summary": "生文：hy4-flash、hy4、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；DeepSeek V4.1 Flash 1017",
     "quota": "10 亿 Token（仅限产品内使用，不按 API 官方价折价）",
     "cost": "全程 0 元",
     "deadline": "2026-12-31 23:59",
     "officialUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
     "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "要实名、限产品内使用、需微信小程序账号、仅限云开发内使用、文生图、图生图；在微信公众平台报名，小程序账号限一次。额度限小程序基础库、小程序调用云函数或云托管、云开发控制台。hy3 将于 12 月 30 日零点下线并转 hy4-flash，使用 hunyuan-v3 的代码须一并改为 cloudbase。生图需手动切至 hy-image-v3.5-preview，可抵扣赠额。赠送 Token 用完后仅资源点套餐可继续抵扣。",
+    "conditions": "要实名、限产品内使用、需微信小程序账号、仅限云开发内使用、文生图、图生图；在微信公众平台报名，每个小程序账号限领一次。12 月 21 日起，只有小程序基础库、小程序调用的云函数或云托管、云开发控制台可抵扣赠额。其他来源改扣套餐额度，无可用套餐额度或模型未启用时调用失败。生图需手动切至 hy-image-v3.5-preview。赠额耗尽后，只有资源点套餐可继续抵扣。",
     "risk": "有效期：资源包自申请成功起 6 个月有效；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
     "region": "国内平台",
     "tags": [
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "ScaleDown 12 月限免五款专用模型",
@@ -149,7 +111,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "WorkBuddy Hy4 flash 限时免费",
@@ -187,7 +149,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "海绵音乐每天登录领 100 积分",
@@ -206,7 +168,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "秒悟免费版每天登录领 500 积分",
@@ -225,7 +187,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "魔搭社区每天送 200 魔粒调模型 API",
@@ -244,7 +206,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "ACE Music 免费版每天可生成 4 首歌",
@@ -263,7 +225,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Cloudflare Workers AI 每天免费 1 万 Neurons",
@@ -282,7 +244,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Fortytwo 免费调用 DeepSeek V4.1 Flash 1017",
@@ -301,7 +263,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "PhanthyWork 每日签到领 300 积分",
@@ -320,26 +282,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
-  },
-  {
-    "title": "TRAE 每天签到领 100 积分",
-    "provider": "字节 TRAE",
-    "category": "dev",
-    "summary": "TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用；DeepSeek V4 Pro",
-    "quota": "100 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": "https://docs.trae.cn/ide_plans-and-billing",
-    "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "限产品内使用、仅电脑端；在 TRAE 国内版点头像，菜单里点“签到”，免费账号每天领 100 积分（会员 200）；积分只能在 TRAE 里用。",
-    "risk": "有效期：领取后 31 天；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国内平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "云知声 U Plan 免费档每周 2500 积分",
@@ -358,13 +301,13 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Drex 每月 5 美元模型调用额度",
     "provider": "Nace AI",
     "category": "dev",
-    "summary": "所有模型：Drex Max v1.2、Drex Max Finance 等当前可用型号，另可用于文档理解与 Drex Search。",
+    "summary": "适用 Drex Max v2（默认）、Drex Max v1.2、Drex Max Finance，也可用于文档理解与 Drex Search。",
     "quota": "≈¥33（每月 · 5 美元，按模型榜汇率）",
     "cost": "全程 0 元",
     "deadline": null,
@@ -377,19 +320,19 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-12"
   },
   {
     "title": "LiveKit 每月送 2.50 美元模型推理额度",
     "provider": "LiveKit",
     "category": "ai",
-    "summary": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6；自带厂商 API Key 的插件费用不…",
+    "summary": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6、Gemini Transcribe L…",
     "quota": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
     "cost": "全程 0 元",
     "deadline": null,
     "officialUrl": "https://livekit.com/pricing",
     "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "需开发接入；Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。",
+    "conditions": "需开发接入；Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2720 万 Token。",
     "risk": "有效期：每月 1 日刷新，未用额度不结转；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
     "region": "国外平台",
     "tags": [
@@ -415,7 +358,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "PhanthyWork 体验版每 30 天发 3000 积分",
@@ -434,7 +377,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "TRAE 国内版每月 500 积分",
@@ -453,26 +396,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
-  },
-  {
-    "title": "Telnyx 新用户送 25 美元 AI 额度",
-    "provider": "Telnyx",
-    "category": "ai",
-    "summary": "Telnyx AI 产品中的所有模型，包括自营 Inference 的 DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、Kimi K3 等；也会与其他 AI 产品共用这份额度；DeepSeek V4.1 Flash 1017",
-    "quota": "≈¥167（25 美元，按模型榜汇率）",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
-    "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "无需绑卡、升级后改为 5 美元；用邮箱注册预试用账户后自动到账，无需绑卡；可抵 Telnyx Inference 等 AI 产品用量，用完即停。主动升级为完整账户后，原 25 美元优惠会被替换为 5 美元通用额度。约合 DeepSeek V4.1 Flash 1017 2.7 亿 Token。",
-    "risk": "有效期：有效期以账户显示的剩余天数为准；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国外平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "LandingAI 新用户领 1000 文档识别积分",
@@ -491,7 +415,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "VLM Run 新用户送 10 美元",
@@ -510,7 +434,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Zed 14 天试用领 5 美元模型额度",
@@ -529,7 +453,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "千问办公首次激活桌面端送 30 天基础版",
@@ -548,7 +472,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "Agenta 免费版注册赠 500 积分",
@@ -567,7 +491,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "AMD Radeon Token Factory（中国开发者门户每日免费额度）",
@@ -585,7 +509,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "ZCode Start Plan 新用户 5 天体验（GLM-5.4 每天 300 万 + GLM-5.3-Flash 每天 500 万 Tokens）",
@@ -621,7 +545,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "阿里云 PAI 新用户免费试用（EAS 模型在线服务 500 元抵扣金 + DLC 分布式训练 100 计算时）",
@@ -876,168 +800,6 @@
     "lastVerified": "2026-12-03"
   },
   {
-    "title": "腾讯云语音合成 TTS 免费资源包（基础 / 精品音色 800 万字符，大模型音色 10 万字符）",
-    "provider": "腾讯云语音合成 TTS 免费资源包",
-    "category": "ai",
-    "summary": "在腾讯云语音合成控制台领取免费资源包：基础 / 精品音色 800 万字符、大模型音色 10 万字符、超自然大模型音色 2 万字符，领取后三个月内有效，仅支持通用语音合成接口",
-    "quota": "在腾讯云语音合成控制台领取免费资源包：基础 / 精品音色 800 万字符、大模型音色 10 万字符、超自然大模型音色 2 万字符，领取后三个月内有效，仅支持通用语音合成接口",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/tencent-tts-free-resources/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "PaddleOCR 官网免费 API（每日文档解析上限 20,000 页）",
-    "provider": "PaddleOCR 官网免费 API",
-    "category": "ai",
-    "summary": "PaddleOCR 官网的免费 API 调用每日文档解析上限为 20,000 页，支持大批量 PDF 解析，并提供 MCP 与 Skills 服务；网页端未登录每日可试用 3 次，…",
-    "quota": "PaddleOCR 官网的免费 API 调用每日文档解析上限为 20,000 页，支持大批量 PDF 解析，并提供 MCP 与 Skills 服务；网页端未登录每日可试用 3 次，…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/paddleocr-official-free-api-20k-pages-daily/",
-    "conditions": "国内手机号",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "百度智能云语音技术免费测试资源（短语音识别 5 万次 + 实时识别 10 小时 + 音频转写 10 小时）",
-    "provider": "百度智能云语音技术免费测试资源",
-    "category": "ai",
-    "summary": "完成个人实名认证即可领取：短语音识别标准版（中文普通话）5 万次、实时语音识别 10 小时、音频文件转写 10 小时（中文 / 英文 / 音视频字幕均各 10 小时）、端到端语音语…",
-    "quota": "完成个人实名认证即可领取：短语音识别标准版（中文普通话）5 万次、实时语音识别 10 小时、音频文件转写 10 小时（中文 / 英文 / 音视频字幕均各 10 小时）、端到端语音语…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/baidu-speech-free-test-resources/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "百度飞桨 AI Studio 大模型 API（每位开发者 100 万 Tokens）",
-    "provider": "百度飞桨 AI Studio 大模型 API",
-    "category": "ai",
-    "summary": "AI Studio 为每位开发者提供 100 万 Tokens 免费额度，可通过 OpenAI 兼容接口调用文心 ERNIE 5.1 / 5.0 / 4.5、DeepSeek V3…",
-    "quota": "AI Studio 为每位开发者提供 100 万 Tokens 免费额度，可通过 OpenAI 兼容接口调用文心 ERNIE 5.1 / 5.0 / 4.5、DeepSeek V3…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/baidu-aistudio-llm-api/",
-    "conditions": "国内手机号",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "阿里云智能语音交互新用户 3 个月免费试用（录音文件识别每天 2 小时）",
-    "provider": "阿里云智能语音交互新用户 3 个月免费试用",
-    "category": "ai",
-    "summary": "新用户 3 个月免费试用：录音文件识别每隔 24 小时可免费识别 2 小时音频，一句话识别和实时语音识别各提供 2 路免费并发",
-    "quota": "新用户 3 个月免费试用：录音文件识别每隔 24 小时可免费识别 2 小时音频，一句话识别和实时语音识别各提供 2 路免费并发",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/aliyun-isi-asr-trial/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "腾讯云图像搜索每月免费额度（创建图片 + 检索图片各 10000 次 / 月）",
-    "provider": "腾讯云图像搜索每月免费额度",
-    "category": "ai",
-    "summary": "开通腾讯云图像搜索后，创建图片和检索图片两个计费接口每月各 10000 次免费调用，每月发放",
-    "quota": "开通腾讯云图像搜索后，创建图片和检索图片两个计费接口每月各 10000 次免费调用，每月发放",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/tencent-image-search-monthly-free-10000/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-01"
-  },
-  {
-    "title": "讯飞开放平台通用票证识别免费包（2000 次，有效期 1 年）",
-    "provider": "讯飞开放平台通用票证识别免费包",
-    "category": "ai",
-    "summary": "讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用，调用量 2000 次，有效期 1 年，单价标「免费」",
-    "quota": "讯飞开放平台通用票证识别产品页「免费包」：个人开发者和企业开发者免费使用，调用量 2000 次，有效期 1 年，单价标「免费」",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/xfyun-invoice-recognition-2000-free-pack/",
-    "conditions": "国内手机号",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-01"
-  },
-  {
-    "title": "讯飞开放平台同声传译免费包（20 小时，5 路并发，90 天有效）",
-    "provider": "讯飞开放平台同声传译免费包",
-    "category": "ai",
-    "summary": "讯飞开放平台同声传译产品页「免费包」：免费使用，时长 20 小时，并发 5 路，有效期 90 天，单价标「免费」",
-    "quota": "讯飞开放平台同声传译产品页「免费包」：免费使用，时长 20 小时，并发 5 路，有效期 90 天，单价标「免费」",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/xfyun-simultaneous-interpretation-20h-free-pack/",
-    "conditions": "国内手机号",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-01"
-  },
-  {
-    "title": "讯飞开放平台语音评测新用户免费礼包（个人认证 1 万次 / 企业认证 10 万次，90 天有效）",
-    "provider": "讯飞开放平台语音评测新用户免费礼包",
-    "category": "ai",
-    "summary": "讯飞开放平台语音评测产品页「新用户免费礼包」：完成实名认证后免费领取，个人认证 1 万次、企业认证 10 万次，有效期 90 天，单价标「0 元试用」",
-    "quota": "讯飞开放平台语音评测产品页「新用户免费礼包」：完成实名认证后免费领取，个人认证 1 万次、企业认证 10 万次，有效期 90 天，单价标「0 元试用」",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/xfyun-ise-newuser-free-pack/",
-    "conditions": "国内手机号 / 实名认证",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "国内直连",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-01"
-  },
-  {
     "title": "秒悟 Meoo（阿里云 AI 应用生成）免费版：新用户登录送 5,000 积分，每日登录再送 500 积分",
     "provider": "秒悟 Meoo",
     "category": "cloud",
@@ -1251,7 +1013,7 @@
     "tags": [
       "未核实"
     ],
-    "lastVerified": "2026-12-10"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "阿里云无影 AgentBay（新用户 100 积分体验券）",
@@ -1450,24 +1212,6 @@
       "未核实"
     ],
     "lastVerified": "2026-12-07"
-  },
-  {
-    "title": "ScoutCode Scout 免费编程 Agent（无需账号每天 200 次请求，免费账号 400 次）",
-    "provider": "ScoutCode Scout 免费编程 Agent",
-    "category": "dev",
-    "summary": "桌面编程 Agent，内置 7 个免费模型，每次请求 0 美元：不注册每天 200 次请求（每分钟最多 10 次），验证免费账号后每天最多 400 次（每分钟最多 15 次）；一个…",
-    "quota": "桌面编程 Agent，内置 7 个免费模型，每次请求 0 美元：不注册每天 200 次请求（每分钟最多 10 次），验证免费账号后每天最多 400 次（每分钟最多 15 次）；一个…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/scoutcode-scout-free-coding-agent-200-requests-daily/",
-    "conditions": "免门槛",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "海外",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-06"
   },
   {
     "title": "腾讯云 Cloud Studio 云端 IDE 免费机时（首次绑定送 20 机时 + 每日登录领 2 机时，含 CPU / GPU 算力）",
@@ -1878,7 +1622,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "模思 MOSS-Live-1.1 实时音视频对话限免",
@@ -1897,7 +1641,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "模思 MOSS-VL 两款视觉理解模型限时免费",
@@ -1916,7 +1660,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "腾讯云混元生 3D 新人领 100 或 500 积分",
@@ -1935,7 +1679,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "小米 MiMo 三款 V2.5 语音合成模型限时免费",
@@ -1954,7 +1698,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "云知声 U2-Decision 限时免费调用",
@@ -1973,26 +1717,26 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "OpenCode 限时免费用 Hy4 flash、DeepSeek 等模型",
     "provider": "OpenCode",
     "category": "dev",
-    "summary": "Hy4 flash、DeepSeek V4.1 Flash、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Seaglass Alpha、Flint 40B、Iceman、Big Pic…",
+    "summary": "Hy4 flash、DeepSeek V4.1 Flash、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Flint 1.1、Iceman、Big Pickle 和两款 Nemotro…",
     "quota": "免费（指定模型限免）",
     "cost": "全程 0 元",
     "deadline": null,
     "officialUrl": "https://opencode.ai/docs/console/models/",
     "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "限产品内使用、部分数据用于训练、Nemotron 仅测试；在 OpenCode 内选用免费模型。Hy4 flash 和 DeepSeek V4.1 Flash 零留存不训练。Muse Ember 1.1 限部分地区、有每日上限且留存 30 天（不训练）；SubQ Savant 1.4 有每日上限且留存防滥用。Tidepool Alpha、Seaglass Alpha、Iceman、Big Pickle 与 Flint 40B 数据可用于改进模型。两款 Nemotron 仅供测试。",
+    "conditions": "限产品内使用、部分数据用于训练、Nemotron 仅测试；在 OpenCode 内选用免费模型。Hy4 flash 和 DeepSeek V4.1 Flash 不留存、不训练。Muse Ember 1.1 限部分地区，每日有上限，留存 30 天、不训练。SubQ Savant 1.4 每日有上限，留存请求防滥用、不训练。Tidepool Alpha、Iceman、Big Pickle 和 Flint 1.1 的数据可用于改进模型，Flint 1.1 留存 30 天。两款 Nemotron 仅供测试，请勿提交个人或保密数据。",
     "risk": "额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
     "region": "国内平台",
     "tags": [
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-13"
   },
   {
     "title": "哔哩哔哩 Index-Translate 免费图文翻译接口",
@@ -2011,7 +1755,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "硅基流动 OCR、语音、向量和生图模型免费调用",
@@ -2030,7 +1774,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-13"
   },
   {
     "title": "七牛云免费调用 Nemotron 3 Ultra",
@@ -2049,7 +1793,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "SoMark OXR 免费解析文档 API",
@@ -2068,7 +1812,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-11"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "商汤小浣熊新用户免费领最高 9,000 积分",
@@ -2087,62 +1831,7 @@
       "全程0元",
       "现在可领"
     ],
-    "lastVerified": "2026-12-10"
-  },
-  {
-    "title": "智谱 GLM Coding Plan 免费领 7 天体验卡",
-    "provider": "智谱",
-    "category": "dev",
-    "summary": "GLM Coding Plan 支持的模型，包括 GLM-5.4、GLM-5.3、GLM-5.3-Flash；GLM-5.3 Flash",
-    "quota": "2000 积分（暂无适用的积分单独售价，暂不折价）",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
-    "sourceUrl": "https://aihot.news/free-tokens",
-    "conditions": "限产品内使用、从未订阅用户、每人限领一次；从未订阅过 GLM Coding Plan 的用户每人可领一次，领取后立即生效。积分可在 ZCode、Claude Code、Codex、Cursor 等智谱支持的工具中使用，需用个人编程套餐的密钥，不能抵扣标准模型接口费用。",
-    "risk": "有效期：领取后 7 天，积分用完即结束；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
-    "region": "国内平台",
-    "tags": [
-      "全程0元",
-      "现在可领"
-    ],
-    "lastVerified": "2026-12-05"
-  },
-  {
-    "title": "Vercel AI Gateway 免费档（每月 $5 额度）",
-    "provider": "Vercel AI Gateway 免费档",
-    "category": "cloud",
-    "summary": "每个 Vercel 团队账号自带 AI Gateway 免费档：每月含 $5 额度，可调用「Free Tier eligible」模型子集，请求按模型限速且低于付费档",
-    "quota": "每个 Vercel 团队账号自带 AI Gateway 免费档：每月含 $5 额度，可调用「Free Tier eligible」模型子集，请求按模型限速且低于付费档",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/vercel-ai-gateway-free-credits/",
-    "conditions": "邮箱注册",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "海外",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
-  },
-  {
-    "title": "MuleRun 免费档（通用 Agent 平台，注册送 500 credits，每天再送 200）",
-    "provider": "MuleRun 免费档",
-    "category": "cloud",
-    "summary": "Free 档 0 美元：注册送 500 bonus credits，另每天刷新 200 bonus credits；可同时运行 10 个任务、部署 5 个页面、10GB 云盘、连接…",
-    "quota": "Free 档 0 美元：注册送 500 bonus credits，另每天刷新 200 bonus credits；可同时运行 10 个任务、部署 5 个页面、10GB 云盘、连接…",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://lanmao.ai/zh/o/mulerun-free-200-daily-credits/",
-    "conditions": "邮箱注册",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "海外",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-14"
   },
   {
     "title": "豆包（字节跳动）",
@@ -2240,35 +1929,289 @@
     "lastVerified": "2026-08-05"
   },
   {
-    "title": "阿里云学生免费ECS试用",
-    "provider": "阿里云",
-    "category": "cloud",
-    "summary": "面向在校大学生提供免费ECS试用权益，学生认证后享最长7个月2核2G服务器。",
-    "quota": "最长7个月2核2G服务器",
+    "title": "TRAE 国内版新用户限时免费用 MiniMax M4",
+    "provider": "字节 TRAE",
+    "category": "dev",
+    "summary": "TRAE 国内版桌面端内的 MiniMax M4；MiniMax-M4",
+    "quota": "免费（新注册用户限时免费用 MiniMax M4）",
+    "cost": "全程 0 元",
+    "deadline": "2026-12-16 23:59",
+    "officialUrl": "https://forum.trae.cn/t/topic/610660",
+    "sourceUrl": "https://aihot.news/free-tokens",
+    "conditions": "限产品内使用、仅电脑端、限新注册用户、限时福利；北京时间 12 月 9 日 0 点至 12 月 16 日 23:59 新注册 TRAE 国内版账号的用户，登录国内版桌面端即可限时免费使用 MiniMax M4。具体可用量以客户端提示为准。",
+    "risk": "额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
+    "region": "国内平台",
+    "tags": [
+      "全程0元",
+      "现在可领"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "智谱 GLM Coding Plan 免费领 7 天体验卡",
+    "provider": "智谱",
+    "category": "dev",
+    "summary": "GLM Coding Plan 支持的模型，包括 GLM-5.4、GLM-5.3、GLM-5.3-Flash；GLM-5.3 Flash",
+    "quota": "2000 积分（暂无适用的积分单独售价，暂不折价）",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
+    "sourceUrl": "https://aihot.news/free-tokens",
+    "conditions": "限产品内使用、从未订阅用户、每人限领一次；从未订阅过 GLM Coding Plan 的用户每人可领一次，领取后立即生效。积分可在 ZCode、Claude Code、Codex、Cursor 等智谱支持的工具中使用，需用个人编程套餐的密钥，不能抵扣标准模型接口费用。",
+    "risk": "有效期：领取后 7 天，积分用完即结束；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
+    "region": "国内平台",
+    "tags": [
+      "全程0元",
+      "现在可领"
+    ],
+    "lastVerified": "2026-12-05"
+  },
+  {
+    "title": "硅基流动 SiliconFlow",
+    "provider": "硅基流动 SiliconFlow",
+    "category": "ai",
+    "summary": "9B 及以下开源模型永久免费不限量；新用户注册另享约 14 元额度，实名认证后再领 16 元代金券",
+    "quota": "9B 及以下开源模型永久免费不限量；新用户注册另享约 14 元额度，实名认证后再领 16 元代金券",
     "cost": "全程 0 元",
     "deadline": null,
     "officialUrl": null,
-    "sourceUrl": "https://developer.aliyun.com/article/1786606",
-    "conditions": "在校大学生；需学生认证",
+    "sourceUrl": "https://lanmao.ai/zh/o/siliconflow/",
+    "conditions": "国内手机号 / 实名认证",
     "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "未公布",
+    "region": "国内直连",
     "tags": [
-      "未核实",
-      "国内学生可领"
+      "未核实"
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-13"
   },
   {
-    "title": "Azure for Students 学生免费额度",
+    "title": "微信小程序成长计划 AI 资源包（二期：混元 Hy3 共 10 亿 Token + 10 万张生图，6 个月有效）",
+    "provider": "微信小程序成长计划 AI 资源包",
+    "category": "ai",
+    "summary": "成功报名「小程序成长计划」二期后赠送「AI 资源包」：混元 Hy3 文本 Token 10 亿 + 混元生图 10 万张，自申请成功之日起 6 个月有效，同时送 6 个月个人版云开…",
+    "quota": "成功报名「小程序成长计划」二期后赠送「AI 资源包」：混元 Hy3 文本 Token 10 亿 + 混元生图 10 万张，自申请成功之日起 6 个月有效，同时送 6 个月个人版云开…",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/wechat-mini-program-growth-plan-ai-pack/",
+    "conditions": "微信登录 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "title": "Cloudflare AI Search（原 AutoRAG）免费计划：每月 1000 次语义查询 / 500 万摄取 Token",
+    "provider": "Cloudflare AI Search",
+    "category": "cloud",
+    "summary": "Workers 免费计划每月含 500 万摄取 tokens、10 GB-月存储、1000 次语义查询、1000 次全文查询；最多 100 个实例，每实例 10 万文件",
+    "quota": "Workers 免费计划每月含 500 万摄取 tokens、10 GB-月存储、1000 次语义查询、1000 次全文查询；最多 100 个实例，每实例 10 万文件",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/cloudflare-ai-search-free-1k-queries-monthly/",
+    "conditions": "邮箱注册",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "海外",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "title": "Cloudflare Vectorize 向量数据库免费档：500 万存储维度 / 每月 3000 万查询维度",
+    "provider": "Cloudflare Vectorize 向量数据库免费档：500 万存储维度 / 每月 3000 万查询维度",
+    "category": "cloud",
+    "summary": "Workers 免费计划可用：500 万个存储向量维度，每月 3000 万个查询向量维度，长期有效",
+    "quota": "Workers 免费计划可用：500 万个存储向量维度，每月 3000 万个查询向量维度，长期有效",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/cloudflare-vectorize-free-5m-stored-30m-queried/",
+    "conditions": "邮箱注册",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "海外",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-13"
+  },
+  {
+    "title": "TRAE 每天签到领 50 积分",
+    "provider": "字节 TRAE",
+    "category": "dev",
+    "summary": "适用于免费账号可调用的内置模型，如 GLM-5.3、DeepSeek-V4-Pro；DeepSeek V4 Pro",
+    "quota": "≈¥2.5（每天 · 50 积分，按TRAE 官方会员增购价每 1000 积分 50 元，免费用户不可增购）",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": "https://docs.trae.cn/ide_plans-and-billing",
+    "sourceUrl": "https://aihot.news/free-tokens",
+    "conditions": "限产品内使用、仅电脑端；TRAE 国内版免费用户每天签到可领 50 积分，每次所领积分有效期为 31 个自然日。积分可用于账号能调用的内置模型，例如 GLM-5.3 和 DeepSeek-V4-Pro。",
+    "risk": "有效期：领取后有效 31 个自然日；额度政策可能随时调整；若官方页要求绑卡或付费，就不要领取",
+    "region": "国内平台",
+    "tags": [
+      "全程0元",
+      "现在可领"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "七牛云 Conatus 限时免费模型（实名用户每日 1 亿 Token，至 12 月 31 日）",
+    "provider": "七牛云 Conatus 限时免费模型",
+    "category": "ai",
+    "summary": "1024 程序员节活动延长至 2026-12-31：完成实名认证的账号每日可免费调用 Conatus 融合模型 1 亿 Token，每日 00:00 重置；用完直接停止调用，不扣费",
+    "quota": "1024 程序员节活动延长至 2026-12-31：完成实名认证的账号每日可免费调用 Conatus 融合模型 1 亿 Token，每日 00:00 重置；用完直接停止调用，不扣费",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/qiniu-conatus-free-daily-100m-tokens/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "腾讯云人脸融合每月免费额度（图片人脸融合 1000 次 / 月 + 10 个免费素材）",
+    "provider": "腾讯云人脸融合每月免费额度",
+    "category": "ai",
+    "summary": "首次开通人脸融合后，图片人脸融合接口每月 1000 次免费调用（每月 1 日发放）+ 10 个一次性免费素材；专业版另有一次性 100 次免费包，需在控制台手动领取，有效期 1 年",
+    "quota": "首次开通人脸融合后，图片人脸融合接口每月 1000 次免费调用（每月 1 日发放）+ 10 个一次性免费素材；专业版另有一次性 100 次免费包，需在控制台手动领取，有效期 1 年",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/tencent-face-fusion-monthly-free/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "腾讯云人脸识别每月免费额度（检测 / 比对 / 搜索等每种服务 10000 次 / 月）",
+    "provider": "腾讯云人脸识别每月免费额度",
+    "category": "ai",
+    "summary": "开通人脸识别后，人脸检测与分析、五官定位、人脸比对、人脸验证、人脸搜索、人员库管理每种服务每月 10000 次免费调用，高精度静态活体检测每月 1000 次，以资源包形式每月发放",
+    "quota": "开通人脸识别后，人脸检测与分析、五官定位、人脸比对、人脸验证、人脸搜索、人员库管理每种服务每月 10000 次免费调用，高精度静态活体检测每月 1000 次，以资源包形式每月发放",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/tencent-face-recognition-monthly-free/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "腾讯云图像识别每月免费额度（商品 / 车辆 / 宠物等 7 个接口各 1000 次 / 月）",
+    "provider": "腾讯云图像识别每月免费额度",
+    "category": "ai",
+    "summary": "开通腾讯云图像分析与处理后，商品识别、车辆识别、车辆识别（增强版）、文件封识别、宠物识别、厨师穿戴识别、安全属性识别每个接口每月 1000 次免费调用，每月 1 日自动发放",
+    "quota": "开通腾讯云图像分析与处理后，商品识别、车辆识别、车辆识别（增强版）、文件封识别、宠物识别、厨师穿戴识别、安全属性识别每个接口每月 1000 次免费调用，每月 1 日自动发放",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/tencent-image-recognition-monthly-free/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "天翼 AI 星辰 MaaS：Xing4.1-Preview 10 亿 Tokens 资源包券（0 元核销，至 12 月 15 日）",
+    "provider": "天翼 AI 星辰 MaaS：Xing4.1-Preview 10 亿 Tokens 资源包券",
+    "category": "ai",
+    "summary": "天翼 AI 开放平台 2026-11-27 至 12-15 每个主账号限领一次 Xing4.1-Preview 10 亿 Tokens 资源包券，领券后 10 天内核销，官方标价值…",
+    "quota": "天翼 AI 开放平台 2026-11-27 至 12-15 每个主账号限领一次 Xing4.1-Preview 10 亿 Tokens 资源包券，领券后 10 天内核销，官方标价值…",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/teleai-xing41-preview-1b-tokens-coupon/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "MOSS 开放平台 MOSS-Live-1.1 实时语音 / 视频通话限时免费（0 积分，含联网搜索）",
+    "provider": "MOSS 开放平台 MOSS-Live-1.1 实时语音 / 视频通话限时免费",
+    "category": "ai",
+    "summary": "MOSS-Live-1.1 实时语音通话原价 0.25 元 / 分钟、视频通话 0.40 元 / 分钟，限免期间全部 0 积分，会话内联网搜索也免费；每个用户最多 3 条并发连接，…",
+    "quota": "MOSS-Live-1.1 实时语音通话原价 0.25 元 / 分钟、视频通话 0.40 元 / 分钟，限免期间全部 0 积分，会话内联网搜索也免费；每个用户最多 3 条并发连接，…",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/moss-live-1-1-realtime-voice-video-free/",
+    "conditions": "国内手机号",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "腾讯云声音复刻免费资源包（一句话版 5 个音色 + 1 万字符合成）",
+    "provider": "腾讯云声音复刻免费资源包",
+    "category": "ai",
+    "summary": "开通声音复刻后在控制台领取一次免费资源包：一句话版声音复刻 5 个音色 + 复刻音色合成 1 万字符，领取后 3 个月内有效，每个账号限领一次",
+    "quota": "开通声音复刻后在控制台领取一次免费资源包：一句话版声音复刻 5 个音色 + 复刻音色合成 1 万字符，领取后 3 个月内有效，每个账号限领一次",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/tencent-voice-clone-free-pack/",
+    "conditions": "国内手机号 / 实名认证",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "华为 DevEco Code 内置 GLM-5.1 / GLM-5.3 免费用（华为账号登录，每分钟 50 次）",
+    "provider": "华为 DevEco Code 内置 GLM-5.1 / GLM-5.3 免费用",
+    "category": "dev",
+    "summary": "DevEco Code（终端里的鸿蒙 AI 编程 Agent，也有 DevEco Studio 插件）登录华为开发者账号即可用内置 GLM-5.1 与 GLM-5.3，官方文档写单…",
+    "quota": "DevEco Code（终端里的鸿蒙 AI 编程 Agent，也有 DevEco Studio 插件）登录华为开发者账号即可用内置 GLM-5.1 与 GLM-5.3，官方文档写单…",
+    "cost": "全程 0 元",
+    "deadline": null,
+    "officialUrl": null,
+    "sourceUrl": "https://lanmao.ai/zh/o/huawei-deveco-code-builtin-glm-free-50rpm/",
+    "conditions": "国内手机号",
+    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
+    "region": "国内直连",
+    "tags": [
+      "未核实"
+    ],
+    "lastVerified": "2026-12-14"
+  },
+  {
+    "title": "面向学生的 Azure（Azure for Students）",
     "provider": "Microsoft Azure",
     "category": "cloud",
-    "summary": "面向学生的Azure免费订阅，无需信用卡，可使用学校电子邮件注册，在校就读期间可按年续订。",
-    "quota": "100美元额度，12个月内用于Azure服务；12个月内每月免费使用超过20项热门服务（仅限新Azure客户）；每月免费试用超过65项始终免费的服务",
+    "summary": "提供 100 美元初始 Azure 额度及精选免费服务，注册时无需信用卡。",
+    "quota": "100 美元初始额度，限前 12 个月使用；精选免费服务的具体额度未公布",
     "cost": "全程 0 元",
     "deadline": null,
-    "officialUrl": "https://azure.microsoft.com/zh-cn/free/students",
-    "sourceUrl": "https://azure.microsoft.com/zh-cn/free/students",
-    "conditions": "仅适用于全日制大学生；需使用学校电子邮件；学生资格不确定",
+    "officialUrl": "https://azure.microsoft.com/zh-cn/pricing/offers/ms-azr-0170p",
+    "sourceUrl": "https://azure.microsoft.com/zh-cn/pricing/offers/ms-azr-0170p",
+    "conditions": "须已满 18 岁，并以全日制学生身份在公认的学位颁发两年或四年制教育机构就读；须通过组织电子邮件地址验证学业状况；每位符合条件的客户仅限一份订阅；激活供应有限，供完即止；学生资格不确定",
     "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
     "region": "未公布",
     "tags": [
@@ -2278,71 +2221,16 @@
     "lastVerified": null
   },
   {
-    "title": "JetBrains Student Pack 学生免费许可证",
-    "provider": "JetBrains",
-    "category": "dev",
-    "summary": "JetBrains通过Student Pack向学生免费提供完整功能的IDE，限非商业教育用途，在学期间可每年续订。",
-    "quota": "10个IDE",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://creditforstartups.com/students/jetbrains-student",
-    "conditions": "学生；限非商业、教育用途；需每年续订；学生资格不确定",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "未公布",
-    "tags": [
-      "未核实",
-      "谨慎"
-    ],
-    "lastVerified": null
-  },
-  {
-    "title": "Vercel Hobby免费档",
-    "provider": "Vercel",
-    "category": "cloud",
-    "summary": "无需信用卡的Hobby档，供个人使用。",
-    "quota": "未公布",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://perkstack.co/blog/best-free-tier-cloud-hosting",
-    "conditions": "个人使用",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "未公布",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": null
-  },
-  {
-    "title": "Google Colab 免费Notebook算力",
-    "provider": "Google Colab",
-    "category": "compute",
-    "summary": "提供托管Python notebooks，无需信用卡。",
-    "quota": "未公布",
-    "cost": "全程 0 元",
-    "deadline": null,
-    "officialUrl": null,
-    "sourceUrl": "https://gpupicks.com/free-gpu-cloud/",
-    "conditions": "未公布",
-    "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
-    "region": "未公布",
-    "tags": [
-      "未核实"
-    ],
-    "lastVerified": null
-  },
-  {
-    "title": "Cloudflare Workers/Pages免费档",
+    "title": "Cloudflare Pages 免费档",
     "provider": "Cloudflare",
     "category": "cloud",
-    "summary": "无需信用卡的免费档包含Workers、Pages、KV、D1和R2。",
-    "quota": "Workers每天100,000次请求；R2零出口费用；Pages、KV、D1额度未公布",
+    "summary": "可通过 Cloudflare 网络提供静态和全栈站点服务，不收带宽费。",
+    "quota": "带宽 Unlimited；Builds 500 / month，每次 1 个",
     "cost": "全程 0 元",
     "deadline": null,
     "officialUrl": null,
-    "sourceUrl": "https://perkstack.co/blog/best-free-tier-cloud-hosting",
-    "conditions": "未公布",
+    "sourceUrl": "https://www.altftool.com/lookouts/free-domain-hosting/all",
+    "conditions": "单个站点文件数不得超过 20,000；其他条件未公布",
     "risk": "未核实线索，领取前在官方页确认全程 0 元、无需绑卡，额度与条件以官方页面为准",
     "region": "未公布",
     "tags": [
